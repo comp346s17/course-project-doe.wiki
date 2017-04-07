@@ -7,3 +7,6 @@ If the user decides to create an account, they will be taken to a <b>questionnai
 Depending on what feed they choose to view, the user can view their friend feed or dating feed at any given time. Each feed page has a filter button where they can choose the -age -gender -compatibility meter rating of those they wish to see on their feed. The feed has a small blurb for each view-able user: including their name, small info blurb, compatibility meter, view profile button, like button, and delete button. If the user clicks the view profile button, they will see the given user's profile page, if they click the like button AND the other user likes them back they will be given the option to message the user, and if they click the delete button the user's profile blurb will be removed from the feed. 
 <br>
 The user's profile page, includes pictures and any interests they decide to include<br>
+As login as the user is logged in, there are three buttons are the top of the page that take them to 1)Their feeds 2)Message page 3)Their account
+<br>The message page includes their inbox and the abiity to create new message. <Br>
+<br>The account page includes the opition to alter/edit anything in the questionnaire page AND another option to change their user settings and privacy<br>
